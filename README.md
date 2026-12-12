@@ -2,7 +2,7 @@
 
 Proposed concept by Causing Designs for the University of St. La Salle, Bacolod. Not an official USLS app.
 
-**Live demo:** (set after deploy)
+**Live demo:** https://usls-connect-demo-90ztc.sevalla.app
 
 A mobile app for faculty, department chairs and students that works **alongside** AIMS, Canvas (La Salle Interactive), the Apps Portal and OASYS, without replacing them.
 
